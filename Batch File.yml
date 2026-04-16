@@ -1,0 +1,64 @@
+attributes: []
+characters: []
+commands:
+- beginString: \b(?:attrib|cd|chdir|cls|color|copy|del|dir|echo|erase|exit|md|mkdir|move|pause|popd|pushd|rd|ren|rename|rmdir|set|shift|start|title|type)\b
+  ignoreCase: true
+  regularExpression: true
+commentDelimiters:
+  inlineDelimiter: '::'
+comments:
+- beginString: ^\s*@?rem(?:\s.*)?$
+  ignoreCase: true
+  regularExpression: true
+completions: []
+extensions:
+- keyString: bat
+filenames: []
+interpreters: []
+keywords:
+- beginString: (?<=\bcall\s):[^\s]+
+  ignoreCase: true
+  regularExpression: true
+- beginString: '@'
+- beginString: '@(?=\w+)'
+  regularExpression: true
+- beginString: \b(?:call|defined|do|else|endlocal|errorlevel|exist|for|goto|if|in|not|setlocal)\b
+  ignoreCase: true
+  regularExpression: true
+- beginString: ^\s*:[^\s:]+
+  regularExpression: true
+kind: code
+metadata:
+  author: watr
+  description: Windows Batch File
+  distributionURL: https://github.com/watr/WindowsBatch-coteditor
+  lastModified: '2026-04-17'
+  license: MIT License
+  version: '1.0'
+numbers: []
+outlineMenu: []
+strings:
+- beginString: '"(\\.|[^"])*"(?=\s|$|\))'
+  regularExpression: true
+types: []
+values:
+- beginString: 'off'
+  ignoreCase: true
+- beginString: 'on'
+  ignoreCase: true
+variables:
+- beginString: '![A-Za-z0-9_.]+(?::~-?[0-9]+(?:,-?[0-9]+)?)?!'
+  ignoreCase: true
+  regularExpression: true
+- beginString: '%%(?:~?[A-Za-z]|\*)'
+  ignoreCase: true
+  regularExpression: true
+- beginString: '%(?:\*|[0-9]|~[A-Za-z$:_-]*[0-9])'
+  ignoreCase: true
+  regularExpression: true
+- beginString: '%[A-Za-z0-9_.]+(?::~-?[0-9]+(?:,-?[0-9]+)?)?%'
+  ignoreCase: true
+  regularExpression: true
+- beginString: (?<=\bset\s")[^"=\s]+(?==)
+  ignoreCase: true
+  regularExpression: true

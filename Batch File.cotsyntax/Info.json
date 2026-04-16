@@ -1,0 +1,16 @@
+{
+  "fileMap" : {
+    "extensions" : [
+      "bat"
+    ]
+  },
+  "kind" : "code",
+  "metadata" : {
+    "author" : "watr",
+    "description" : "Windows Batch File",
+    "distributionURL" : "https://github.com/watr/WindowsBatch-coteditor",
+    "lastModified" : "2026-04-17",
+    "license" : "MIT License",
+    "version" : "1.0"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "commands" : [
+    {
+      "begin" : "\\b(?:attrib|cd|chdir|cls|color|copy|del|dir|echo|erase|exit|md|mkdir|move|pause|popd|pushd|rd|ren|rename|rmdir|set|shift|start|title|type)\\b",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    }
+  ],
+  "comments" : [
+    {
+      "begin" : "^\\s*@?rem(?:\\s.*)?$",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    }
+  ],
+  "keywords" : [
+    {
+      "begin" : "(?<=\\bcall\\s):[^\\s]+",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    },
+    {
+      "begin" : "@"
+    },
+    {
+      "begin" : "@(?=\\w+)",
+      "regularExpression" : true
+    },
+    {
+      "begin" : "\\b(?:call|defined|do|else|endlocal|errorlevel|exist|for|goto|if|in|not|setlocal)\\b",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    },
+    {
+      "begin" : "^\\s*:[^\\s:]+",
+      "regularExpression" : true
+    }
+  ],
+  "strings" : [
+    {
+      "begin" : "\"(\\\\.|[^\"])*\"(?=\\s|$|\\))",
+      "regularExpression" : true
+    }
+  ],
+  "values" : [
+    {
+      "begin" : "off",
+      "ignoreCase" : true
+    },
+    {
+      "begin" : "on",
+      "ignoreCase" : true
+    }
+  ],
+  "variables" : [
+    {
+      "begin" : "![A-Za-z0-9_.]+(?::~-?[0-9]+(?:,-?[0-9]+)?)?!",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    },
+    {
+      "begin" : "%%(?:~?[A-Za-z]|\\*)",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    },
+    {
+      "begin" : "%(?:\\*|[0-9]|~[A-Za-z$:_-]*[0-9])",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    },
+    {
+      "begin" : "%[A-Za-z0-9_.]+(?::~-?[0-9]+(?:,-?[0-9]+)?)?%",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    },
+    {
+      "begin" : "(?<=\\bset\\s\")[^\"=\\s]+(?==)",
+      "ignoreCase" : true,
+      "regularExpression" : true
+    }
+  ]
+}
