@@ -6,7 +6,7 @@ windows batch file syntax style for CotEditor
 [CotEditor]: https://coteditor.com/
 
 - [Batch File.cotsyntax](<Batch File.cotsyntax>) for CotEditor ver.7 or later
-- [Batch File.yml](<Batch File.yml>) for CotEditor ver.6
+- [Batch File.yml](<Batch File.yml>) for CotEditor ver.6 or earlier
 
 Author
 ----------------------
